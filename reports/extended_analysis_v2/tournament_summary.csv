@@ -1,0 +1,5 @@
+strategy,appearances,wins,win_rate_percent,avg_remaining_points,avg_decision_ms,total_decisions
+Random,240,52,21.67,25.61,0.0006,3237
+Greedy,240,56,23.33,17.51,0.0007,3216
+Heuristic,240,65,27.08,18.5,0.002,3234
+Monte Carlo V2,240,67,27.92,21.9,2.2452,3223

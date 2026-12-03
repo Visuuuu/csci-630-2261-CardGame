@@ -17,11 +17,16 @@ from agents.base_agent import AgentObservation
 from agents.greedy_agent import GreedyAgent
 from agents.heuristic_agent import HeuristicAgent
 from agents.monte_carlo_agent import MonteCarloAgent
+from agents.monte_carlo_v2_agent import MonteCarloV2Agent
 from agents.random_agent import RandomAgent
 from interface.game_controller import GameController
 
 
-STRATEGIES = ("Random", "Greedy", "Heuristic", "Monte Carlo V1")
+BASE_STRATEGIES = ("Random", "Greedy", "Heuristic")
+
+
+def strategies_for(version):
+    return (*BASE_STRATEGIES, f"Monte Carlo {version.upper()}")
 
 
 def make_agent(strategy, seed, simulations, depth):
@@ -37,6 +42,12 @@ def make_agent(strategy, seed, simulations, depth):
             rollout_depth=depth,
             seed=seed,
         )
+    if strategy == "Monte Carlo V2":
+        return MonteCarloV2Agent(
+            num_simulations=simulations,
+            rollout_depth=depth,
+            seed=seed,
+        )
     raise ValueError(f"Unknown strategy: {strategy}")
 
 
@@ -47,10 +58,10 @@ def write_csv(path, rows, columns):
         writer.writerows(rows)
 
 
-def run_tournament(rounds, simulations, depth, max_turns, folder):
+def run_tournament(rounds, simulations, depth, max_turns, folder, strategies):
     """24 seat permutations per round, with deterministic per-game seeds."""
     records = []
-    orderings = list(permutations(STRATEGIES))
+    orderings = list(permutations(strategies))
     total = rounds * len(orderings)
     print(f"Running {total} games ({rounds} × 24 seat arrangements)...", flush=True)
 
@@ -95,7 +106,7 @@ def run_tournament(rounds, simulations, depth, max_turns, folder):
     ])
 
     summary = []
-    for strategy in STRATEGIES:
+    for strategy in strategies:
         items = [row for row in records if row["strategy"] == strategy]
         decisions = sum(row["decision_count"] for row in items)
         total_time = sum(row["decision_time_total_ms"] for row in items)
@@ -122,7 +133,7 @@ def run_tournament(rounds, simulations, depth, max_turns, folder):
     return summary, records
 
 
-def run_same_state_comparison(scenarios, simulations, depth, folder):
+def run_same_state_comparison(scenarios, simulations, depth, folder, strategies):
     """Give all strategies the exact same private observation per scenario."""
     comparisons = []
     found = 0
@@ -148,7 +159,7 @@ def run_same_state_comparison(scenarios, simulations, depth, folder):
             active_color=game.active_color,
         )
         found += 1
-        for strategy_idx, strategy in enumerate(STRATEGIES):
+        for strategy_idx, strategy in enumerate(strategies):
             agent = make_agent(
                 strategy,
                 seed=70000 + found * 10 + strategy_idx,
@@ -220,22 +231,29 @@ def main():
     parser.add_argument("--mc-depth", type=int, default=3)
     parser.add_argument("--max-turns", type=int, default=1000)
     parser.add_argument("--scenarios", type=int, default=12)
+    parser.add_argument(
+        "--monte-carlo-version", choices=("v1", "v2"), default="v1",
+        help="Select which Monte Carlo agent occupies the fourth seat",
+    )
     args = parser.parse_args()
     if min(args.rounds, args.mc_simulations, args.mc_depth, args.max_turns, args.scenarios) <= 0:
         parser.error("All numeric options must be positive")
 
-    folder = Path("reports/extended_analysis")
+    strategies = strategies_for(args.monte_carlo_version)
+    # Keep the original V1 report directory and results untouched when running V2.
+    folder = (Path("reports/extended_analysis") if args.monte_carlo_version == "v1"
+              else Path("reports/extended_analysis_v2"))
     folder.mkdir(parents=True, exist_ok=True)
     summary, records = run_tournament(
-        args.rounds, args.mc_simulations, args.mc_depth, args.max_turns, folder
+        args.rounds, args.mc_simulations, args.mc_depth, args.max_turns, folder, strategies
     )
     comparisons = run_same_state_comparison(
-        args.scenarios, args.mc_simulations, args.mc_depth, folder
+        args.scenarios, args.mc_simulations, args.mc_depth, folder, strategies
     )
     make_charts(summary, folder)
     unfinished = sum(not bool(row["completed"]) for row in records) // 4
     report = [
-        "# Extended AI Experiment Summary", "",
+        f"# Extended AI Experiment Summary — {args.monte_carlo_version.upper()}", "",
         f"- Complete games attempted: **{args.rounds * 24}**",
         f"- Unfinished at turn cap: **{unfinished}**",
         f"- Seat balancing: all 24 assignments repeated **{args.rounds}** times",
@@ -249,7 +267,7 @@ def main():
                       f"| {item['win_rate_percent']:.2f}% "
                       f"| {item['avg_remaining_points']:.2f} "
                       f"| {item['avg_decision_ms']:.4f} |")
-    report.extend(["", f"Same-state scenarios: **{len(comparisons) // 4}**.",
+    report.extend(["", f"Same-state scenarios: **{len(comparisons) // len(strategies)}**.",
                    "Each agent received identical observed cards in each scenario.", "",
                    "Note: these measurements do not by themselves establish statistical significance."])
     (folder / "presentation_summary.md").write_text("\n".join(report) + "\n", encoding="utf-8")
