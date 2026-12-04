@@ -219,3 +219,13 @@ __marimo__/
 /UNO_Research_Reports.zip
 /reports/archive_24/
 /reports/archive_240/
+
+
+# Legacy generated reports
+/reports/four_agents/
+/reports/decision_time.png
+/reports/remaining_points.png
+/reports/win_share.png
+/reports/game_results.csv
+/reports/strategy_summary.csv
+/reports/system_check.json
