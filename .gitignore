@@ -213,3 +213,9 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+
+# Local experiment backups
+/UNO_Final_2400_Reports.zip
+/UNO_Research_Reports.zip
+/reports/archive_24/
+/reports/archive_240/
