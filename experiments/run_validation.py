@@ -56,14 +56,16 @@ def run_scenario(
 
 
 def main():
-    # Run independent analyses of the two rulesets.
+    # Compare both rulesets using 2,400 games each.
     baseline_rows = run_scenario(
         name="baseline_104",
         include_draw_four=False,
+        num_games=2400,
     )
     extended_rows = run_scenario(
         name="extended_108",
         include_draw_four=True,
+        num_games=2400,
     )
     combined_rows = baseline_rows + extended_rows
     export_statistical_summary(

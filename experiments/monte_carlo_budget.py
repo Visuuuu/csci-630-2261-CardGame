@@ -213,7 +213,7 @@ def print_budget_comparison(
 def main():
     config = BudgetStudyConfig(
         budgets=(25, 50, 100),
-        games_per_budget=24,
+        games_per_budget=2400,
         max_turns=1000,
         base_seed=42,
         rollout_depth=3,

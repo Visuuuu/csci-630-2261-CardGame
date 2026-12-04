@@ -1,49 +1,49 @@
 scenario,top_card,active_color,hand,legal_cards,strategy,chosen_card,chosen_color,decision_ms
-1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Random,Green 6,,0.002
-1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Greedy,Yellow 8,,0.0014
-1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Heuristic,Yellow 8,,0.005
-1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Monte Carlo V2,Yellow 8,,6.0987
-2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Random,Yellow Draw Two,,0.0014
-2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Greedy,Wild,Red,0.005
-2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Heuristic,Yellow Draw Two,,0.0035
-2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Monte Carlo V2,Yellow Draw Two,,7.6084
-3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Random,Green 3,,0.0023
-3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Greedy,Green Skip,,0.0018
-3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Heuristic,Green Skip,,0.006
-3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Monte Carlo V2,Green Skip,,4.6221
-4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Random,Red Draw Two,,0.0019
-4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Greedy,Red Draw Two,,0.0013
-4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Heuristic,Red Draw Two,,0.0045
-4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Monte Carlo V2,Red Draw Two,,3.4046
-5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Random,Blue Reverse,,0.0013
-5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Greedy,Blue Reverse,,0.001
-5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Heuristic,Blue Reverse,,0.0037
-5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Monte Carlo V2,Blue Reverse,,3.244
-6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Random,Yellow 3,,0.0017
-6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Greedy,Yellow Skip,,0.0015
-6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Heuristic,Yellow Skip,,0.0048
-6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Monte Carlo V2,Yellow 4,,4.5879
-7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Random,Red 8,,0.0016
-7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Greedy,Yellow Reverse,,0.0014
-7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Heuristic,Yellow Reverse,,0.0046
-7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Monte Carlo V2,Yellow Reverse,,4.5779
-8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Random,Blue 3,,0.0015
-8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Greedy,Blue Draw Two,,0.0012
-8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Heuristic,Blue Draw Two,,0.0052
-8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Monte Carlo V2,Blue Draw Two,,6.3128
-9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Random,Red 1,,0.0014
+1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Random,Green 6,,0.0018
+1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Greedy,Yellow 8,,0.0016
+1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Heuristic,Yellow 8,,0.006
+1,Green 8,Green,Yellow 8 | Green 7 | Green 6 | Yellow 6 | Yellow 4 | Green 3 | Yellow 5,Yellow 8 | Green 7 | Green 6 | Green 3,Monte Carlo V2,Yellow 8,,5.758
+2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Random,Yellow Draw Two,,0.0015
+2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Greedy,Wild,Red,0.0052
+2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Heuristic,Yellow Draw Two,,0.0042
+2,Yellow 1,Yellow,Blue Reverse | Red 4 | Wild | Blue 6 | Red 7 | Yellow Draw Two | Red Draw Two,Wild | Yellow Draw Two,Monte Carlo V2,Yellow Draw Two,,7.0698
+3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Random,Green 3,,0.0012
+3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Greedy,Green Skip,,0.001
+3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Heuristic,Green Skip,,0.0043
+3,Green 1,Green,Red 6 | Blue 4 | Green 1 | Yellow 4 | Green 3 | Blue 6 | Green Skip,Green 1 | Green 3 | Green Skip,Monte Carlo V2,Green Skip,,4.2535
+4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Random,Red Draw Two,,0.0012
+4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Greedy,Red Draw Two,,0.0009
+4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Heuristic,Red Draw Two,,0.0034
+4,Red 6,Red,Blue Skip | Green 3 | Yellow 1 | Yellow 4 | Red Draw Two | Red 6 | Blue 9,Red Draw Two | Red 6,Monte Carlo V2,Red Draw Two,,2.7687
+5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Random,Blue Reverse,,0.0012
+5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Greedy,Blue Reverse,,0.0008
+5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Heuristic,Blue Reverse,,0.003
+5,Blue 2,Blue,Blue Reverse | Red 8 | Red 9 | Green Skip | Red 5 | Green 2 | Red Reverse,Blue Reverse | Green 2,Monte Carlo V2,Blue Reverse,,2.8387
+6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Random,Yellow 3,,0.001
+6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Greedy,Yellow Skip,,0.001
+6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Heuristic,Yellow Skip,,0.0041
+6,Yellow 5,Yellow,Yellow 4 | Blue 8 | Blue 4 | Yellow 3 | Green Reverse | Yellow Skip | Blue 2,Yellow 4 | Yellow 3 | Yellow Skip,Monte Carlo V2,Yellow 4,,4.2435
+7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Random,Red 8,,0.001
+7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Greedy,Yellow Reverse,,0.001
+7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Heuristic,Yellow Reverse,,0.004
+7,Yellow 8,Yellow,Blue 5 | Red 1 | Yellow 1 | Red 8 | Red Draw Two | Yellow Reverse | Green Skip,Yellow 1 | Red 8 | Yellow Reverse,Monte Carlo V2,Yellow Reverse,,4.1353
+8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Random,Blue 3,,0.0011
+8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Greedy,Blue Draw Two,,0.001
+8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Heuristic,Blue Draw Two,,0.0049
+8,Blue 1,Blue,Blue 6 | Green 2 | Red 9 | Blue 8 | Blue 3 | Blue Draw Two | Red 3,Blue 6 | Blue 8 | Blue 3 | Blue Draw Two,Monte Carlo V2,Blue Draw Two,,5.8046
+9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Random,Red 1,,0.0011
 9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Greedy,Red 4,,0.0008
-9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Heuristic,Red 4,,0.0045
-9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Monte Carlo V2,Red 4,,2.8629
-10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Random,Red 4,,0.0012
-10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Greedy,Red 6,,0.0007
-10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Heuristic,Red 6,,0.0033
-10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Monte Carlo V2,Red 4,,2.9033
+9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Heuristic,Red 4,,0.004
+9,Red 6,Red,Yellow 9 | Red 4 | Green 9 | Blue 9 | Yellow 5 | Red 1 | Red 1,Red 4 | Red 1 | Red 1,Monte Carlo V2,Red 4,,2.7305
+10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Random,Red 4,,0.0011
+10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Greedy,Red 6,,0.0008
+10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Heuristic,Red 6,,0.0028
+10,Red 0,Red,Green Reverse | Yellow Skip | Red 6 | Yellow 4 | Blue 6 | Red 4 | Yellow Skip,Red 6 | Red 4,Monte Carlo V2,Red 4,,2.6982
 11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Random,Red 1,,0.0012
-11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Greedy,Red 2,,0.0008
+11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Greedy,Red 2,,0.0007
 11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Heuristic,Red 2,,0.003
-11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Monte Carlo V2,Red 2,,2.8876
-12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Random,Wild,Blue,0.0019
-12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Greedy,Wild,Blue,0.0041
-12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Heuristic,Blue 4,,0.0046
-12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Monte Carlo V2,Blue 3,,10.7963
+11,Red 9,Red,Green 8 | Red 1 | Blue 2 | Yellow 8 | Green 5 | Red 2 | Yellow 2,Red 1 | Red 2,Monte Carlo V2,Red 2,,2.7925
+12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Random,Wild,Blue,0.0017
+12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Greedy,Wild,Blue,0.0046
+12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Heuristic,Blue 4,,0.0045
+12,Blue 6,Blue,Blue 2 | Blue 4 | Wild | Green 5 | Blue 3 | Green Skip | Red 4,Blue 2 | Blue 4 | Wild | Blue 3,Monte Carlo V2,Blue 3,,10.2473

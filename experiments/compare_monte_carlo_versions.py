@@ -240,7 +240,7 @@ def print_comparison(summary_rows: list[dict]):
 
 def main():
     config = VersionComparisonConfig(
-        num_games=24,
+        num_games=2400,
         max_turns=1000,
         base_seed=42,
         mc_simulations=25,

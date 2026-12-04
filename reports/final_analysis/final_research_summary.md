@@ -10,19 +10,19 @@ Generated from the project's existing CSV reports.
 
 | Strategy | Wins | Win rate (%) | CI low (%) | CI high (%) | Avg hand points | Avg decision (ms) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Random | 4 | 16.67 | 6.68 | 35.85 | 28.83 | 0.00 |
-| Greedy | 8 | 33.33 | 17.97 | 53.29 | 17.17 | 0.00 |
-| Heuristic | 4 | 16.67 | 6.68 | 35.85 | 10.38 | 0.00 |
-| Monte Carlo | 8 | 33.33 | 17.97 | 53.29 | 16.62 | 1.58 |
+| Random | 560 | 23.33 | 21.68 | 25.07 | 23.46 | 0.00 |
+| Greedy | 543 | 22.62 | 21.00 | 24.34 | 17.34 | 0.00 |
+| Heuristic | 658 | 27.42 | 25.67 | 29.24 | 16.49 | 0.00 |
+| Monte Carlo | 639 | 26.62 | 24.90 | 28.43 | 19.26 | 1.59 |
 
 #### extended_108
 
 | Strategy | Wins | Win rate (%) | CI low (%) | CI high (%) | Avg hand points | Avg decision (ms) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Random | 7 | 29.17 | 14.91 | 49.17 | 25.38 | 0.00 |
-| Greedy | 8 | 33.33 | 17.97 | 53.29 | 26.29 | 0.00 |
-| Heuristic | 4 | 16.67 | 6.68 | 35.85 | 22.08 | 0.00 |
-| Monte Carlo | 5 | 20.83 | 9.24 | 40.47 | 29.58 | 1.75 |
+| Random | 539 | 22.46 | 20.83 | 24.17 | 32.12 | 0.00 |
+| Greedy | 529 | 22.04 | 20.43 | 23.74 | 24.89 | 0.00 |
+| Heuristic | 695 | 28.96 | 27.18 | 30.81 | 24.24 | 0.00 |
+| Monte Carlo | 637 | 26.54 | 24.81 | 28.34 | 25.49 | 1.97 |
 
 Results from the two rulesets are shown separately because the legal card set differs.
 
@@ -30,11 +30,11 @@ Results from the two rulesets are shown separately because the legal card set di
 
 | Simulations | Wins | Win rate (%) | Avg points | Avg decision (ms) |
 | --- | --- | --- | --- | --- |
-| 25 | 8 | 33.33 | 16.62 | 1.62 |
-| 50 | 8 | 33.33 | 16.58 | 3.08 |
-| 100 | 11 | 45.83 | 15.12 | 5.91 |
+| 25 | 639 | 26.62 | 19.26 | 1.61 |
+| 50 | 624 | 26.00 | 18.82 | 3.18 |
+| 100 | 616 | 25.67 | 18.75 | 6.36 |
 
-Highest observed win-rate budget: **100**.
+Highest observed win-rate budget: **25**.
 
 Lowest observed decision-time budget: **25**.
 
@@ -44,22 +44,22 @@ These are descriptive rankings, not proof that a particular simulation budget is
 
 | Version | Wins | Win rate (%) | CI low (%) | CI high (%) | Avg points | Avg decision (ms) |
 | --- | --- | --- | --- | --- | --- | --- |
-| V1 | 8 | 33.33 | 17.97 | 53.29 | 16.62 | 1.64 |
-| V2 | 9 | 37.50 | 21.16 | 57.29 | 19.38 | 2.36 |
+| V1 | 639 | 26.62 | 24.90 | 28.43 | 19.26 | 1.57 |
+| V2 | 673 | 28.04 | 26.28 | 29.87 | 19.75 | 2.17 |
 
 Observed V2 minus V1 differences:
 
-- Win rate: +4.17 percentage points.
-- Average remaining hand points: +2.75.
-- Average decision time: +0.7215 ms.
+- Win rate: +1.42 percentage points.
+- Average remaining hand points: +0.48.
+- Average decision time: +0.5976 ms.
 
 #### Matched initial conditions
 
-- Both versions won: 5
-- Only V1 won: 3
-- Only V2 won: 4
-- Neither version won: 12
-- Total matched pairs: 24
+- Both versions won: 292
+- Only V1 won: 347
+- Only V2 won: 381
+- Neither version won: 1380
+- Total matched pairs: 2400
 
 A negative remaining-points difference favors V2, while a positive decision-time difference means V2 required more computation.
 
